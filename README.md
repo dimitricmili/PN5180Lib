@@ -2,6 +2,8 @@
 
 A small Python library for the **PN5180 NFC reader from NXP**. It was built for use with the **Raspberry Pi Zero 2 W**, and its SPI and GPIO settings can be customized for other Raspberry Pi models and wiring setups.
 
+This library was originally built as a part of another project, the Fat Cat Feeder ([fc-feeder](https://github.com/dimitricmili/fc-feeder)). I thought it best to turn it into it's own library for others to use. Fat Cat Feeder is an availible simple example this library's use.
+
 ## Scope
 
 This is a simple, basic implementation of the PN5180 interface—not a complete implementation of every PN5180 command or feature.
