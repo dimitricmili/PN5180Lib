@@ -8,6 +8,8 @@ This is a simple, basic implementation of the PN5180 interface—not a complete 
 
 Currently, the library supports **ISO15693 inventory scans**. **ISO/IEC 14443 support is planned but is not implemented yet.**
 
+With RPi-GPIO deprecated and not supported on the Raspberry Pi 5, This library does not currently support that board. Plans to test RPi-LGPIO for replacement are underway to widen the scope of the library.
+
 ## Wiring
 
 The default configuration uses SPI0 and BCM GPIO numbering. Connect the PN5180 module to the Raspberry Pi as follows:
